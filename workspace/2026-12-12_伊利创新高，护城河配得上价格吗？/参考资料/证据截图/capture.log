@@ -1,0 +1,31 @@
+[evidence] 打开 https://www.cnstock.com/commonDetail/839453
+[evidence] 01 伊利创近四年新高：✅ 成功  ['01_伊利创近四年新高_首屏.png', '01_伊利创近四年新高_高亮.png']
+[evidence] 先访问 https://www.eastmoney.com 获取 cookie
+[evidence] 打开 https://finance.eastmoney.com/a/202612093951433424.html
+[evidence] 02 生鲜乳价格与分红承诺：✅ 成功  ['02_生鲜乳价格与分红承诺_首屏.png', '02_生鲜乳价格与分红承诺_高亮.png']
+[evidence] 打开 http://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrwsf3787920.shtml
+node:events:487
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: write EPIPE
+    at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+    at writeGeneric (node:internal/stream_base_commons:150:3)
+    at Socket._writeGeneric (node:net:1026:11)
+    at Socket._write (node:net:1038:8)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at PipeTransport.send (/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/driver/package/lib/coreBundle.js:34369:25)
+    at dispatcherConnection.onmessage (/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/driver/package/lib/coreBundle.js:67801:59)
+    at DispatcherConnection.sendEvent (/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/driver/package/lib/coreBundle.js:18281:14)
+Emitted 'error' event on Socket instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+
+Node.js v24.17.0

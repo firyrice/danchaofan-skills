@@ -1,0 +1,7 @@
+[info] 使用浏览器: /Users/xuxixi/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell
+[info] 股票页状态: 200
+[info] token 就绪，开始拉取行情
+[quote 1/2] 伊利股份 现价 34.7 (0.43%) PE(TTM) 22.07 市值 2194.9亿
+[quote 2/2] 光明乳业 现价 6.82 (0.29%) PE(TTM) -124.34 市值 94.01亿
+
+已写入 /Users/xuxixi/dev/danchaofan-skills/workspace/2026-12-12_伊利股份/参考资料/抓取数据/xueqiu_quote.json，共 2 条行情

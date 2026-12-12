@@ -1,0 +1,41 @@
+{
+  "fetched_at": "2026-11-30 12:35:21",
+  "count": 1,
+  "quotes": [
+    {
+      "symbol": "HK03690",
+      "name": "美团-W",
+      "exchange": "HK",
+      "currency": "HKD",
+      "market_status": "休盘中",
+      "timestamp": "2026-11-30 11:59:51",
+      "current": 68.75,
+      "percent": 1.33,
+      "chg": 0.9,
+      "last_close": 67.85,
+      "open": 69.5,
+      "high": 69.9,
+      "low": 67.45,
+      "high52w": 108.0,
+      "low52w": 61.05,
+      "amplitude": 3.61,
+      "market_capital": 424566433568.75,
+      "market_capital_yi": 4245.66,
+      "float_market_capital_yi": 3847.5,
+      "total_shares": 6175511761,
+      "float_shares": 5596358775,
+      "pe_ttm": -9.92,
+      "pe_lyr": -16.33,
+      "pe_forecast": 43.82,
+      "pb": 2.22,
+      "ps": null,
+      "dividend_yield": null,
+      "eps": -6.9331,
+      "navps": 30.9987,
+      "volume": 58216042,
+      "amount": 4002568728.4,
+      "turnover_rate": 1.04,
+      "volume_ratio": 2.08
+    }
+  ]
+}

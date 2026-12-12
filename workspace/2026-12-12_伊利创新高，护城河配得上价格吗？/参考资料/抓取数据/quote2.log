@@ -1,0 +1,9 @@
+[info] 使用浏览器: /Users/xuxixi/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell
+[info] 股票页状态: 200
+[info] token 就绪，开始拉取行情
+[quote 1/4] 伊利股份 现价 34.7 (0.43%) PE(TTM) 22.07 市值 2194.9亿
+[quote 2/4] 上证指数 现价 3629.1 (-0.65%) PE(TTM) None 市值 637156.53亿
+[quote 3/4] 创业板指 现价 2316.96 (-0.96%) PE(TTM) None 市值 142663.74亿
+[quote 4/4] 蒙牛乳业 现价 22.84 (0.09%) PE(TTM) 39.84 市值 884.18亿
+
+已写入 /Users/xuxixi/dev/danchaofan-skills/workspace/2026-12-12_伊利股份/参考资料/抓取数据/xueqiu_quote_阶段二.json，共 4 条行情

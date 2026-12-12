@@ -1,0 +1,13 @@
+[info] 使用浏览器: /Users/xuxixi/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell
+[info] 股票页状态: 200
+[info] token 就绪，开始拉取热帖列表
+[info] 接口 origin: https://www.xueqiu.com
+[list] page 1: 累计 5 条 (近30天命中 5/5 扫描)(服务端共 300)
+[info] 共取到 5 条热帖，逐条加载正文+评论 ...
+[post 1/5] 112回复 | 正文✗ | 评论0条
+[post 2/5] 72回复 | 正文✗ | 评论0条
+[post 3/5] 16回复 | 正文✗ | 评论0条
+[post 4/5] 109回复 | 正文✗ | 评论0条
+[post 5/5] 98回复 | 正文✗ | 评论0条
+
+已写入 /Users/xuxixi/dev/danchaofan-skills/workspace/2026-12-12_伊利股份/参考资料/抓取数据/xueqiu_hot_posts.json，共 5 条热帖
